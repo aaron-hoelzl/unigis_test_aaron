@@ -1,4 +1,2 @@
-Hall
-Hallo
-Hallo
+
 Hallo
